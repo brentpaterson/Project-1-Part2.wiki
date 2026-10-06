@@ -1,5 +1,7 @@
 Welcome to the Project-1-Part2 wiki!
 
+Deployed Website URL: http://3.81.24.40/
+
 Youtube video: https://youtu.be/bTmfgZyiu7A?si=lQksO7_WqlzC66Z6
 
 
