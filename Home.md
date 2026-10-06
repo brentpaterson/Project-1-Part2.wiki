@@ -1,6 +1,6 @@
 Welcome to the Project-1-Part2 wiki!
 
-Youtube video:
+Youtube video: https://youtu.be/bTmfgZyiu7A?si=lQksO7_WqlzC66Z6
 
 
 Special Issues doc:
