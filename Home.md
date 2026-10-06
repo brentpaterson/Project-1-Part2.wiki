@@ -4,7 +4,7 @@ Deployed Website URL: http://3.81.24.40/
 
 Local Deployed URL: http://localhost:5173/index.html
 
-Youtube video: https://youtu.be/bTmfgZyiu7A?si=lQksO7_WqlzC66Z6
+Youtube video: https://youtu.be/bTmfgZyiu7A
 
 
 Special Issues doc:
