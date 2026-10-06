@@ -1,5 +1,11 @@
 Welcome to the Project-1-Part2 wiki!
 
+Special Issues doc:
+https://docs.google.com/document/d/195dlqmI8E8kfugLwoUbTIcagsrQGLoyfXrfdhY_0MLw/edit?usp=sharing
+
+As PDF:
+[SPECIAL ISSUES 1 & 2.pdf](https://github.com/user-attachments/files/33095150/SPECIAL.ISSUES.1.2.pdf)
+
 
 Screenshots:
 Creating docker file:
